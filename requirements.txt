@@ -1,0 +1,27 @@
+# Core
+torch>=2.2.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Tokenization
+tiktoken>=0.5.0
+
+# Loading official GPT-2 checkpoints (chapters 5-7, appendix E)
+tensorflow-cpu>=2.15.0 ; platform_system != "Darwin"
+tensorflow>=2.15.0 ; platform_system == "Darwin"
+
+# Plotting
+matplotlib>=3.7.0
+
+# Progress bars (chapter 7 response generation/scoring)
+tqdm>=4.66.0
+
+# Process check for the Ollama evaluation step (chapter 7, section 7.8)
+psutil>=5.9.0
+
+# Notebook execution
+jupyter>=1.0.0
+notebook>=7.0.0
+
+# Testing
+pytest>=7.4.0

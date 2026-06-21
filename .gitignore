@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Downloaded datasets and checkpoints (large, regenerable by running the notebooks)
+the-verdict.txt
+instruction-data.json
+instruction-data-with-response.json
+sms_spam_collection/
+sms_spam_collection.zip
+train.csv
+validation.csv
+test.csv
+gpt2/
+*.pth
+*.ckpt
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated plots saved during notebook runs (kept ones go in assets/ deliberately)
+*-plot.pdf
